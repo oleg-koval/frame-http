@@ -11,8 +11,8 @@
   "author": "Francis Stokes",
   "license": "MIT",
   "devDependencies": {
-    "eslint": "^5.14.0",
-    "eslint-config-airbnb-base": "^13.1.0",
+    "eslint": "^10.0.0",
+    "eslint-config-airbnb-base": "^15.0.0",
     "eslint-plugin-import": "^2.16.0",
     "eslint-plugin-jest": "^22.3.0",
     "jest": "^24.1.0"
